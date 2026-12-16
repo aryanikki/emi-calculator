@@ -1,4 +1,5 @@
 # Loan EMI Calculator
+<img width="1740" height="827" alt="image" src="https://github.com/user-attachments/assets/0ced96dc-6972-420f-b830-c4bbd7ba54ef" />
 
 A small, responsive loan EMI calculator built with React and JavaScript.
 
